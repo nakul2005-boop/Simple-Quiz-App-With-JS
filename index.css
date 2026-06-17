@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color:  #eaf4ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  
+}
+h1{
+  margin-top: 0px;
+}
+
+div {
+  text-align: center;
+}
+
+#questions {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#options button {
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+
+  border: none;
+  border-radius: 8px;
+  background-color: #3498db;
+  color: white;
+}
+
+#options button:hover {
+  background-color: #2980b9;
+}
+
+#score {
+  margin-top: 20px;
+  font-size: 18px;
+}
